@@ -45,7 +45,12 @@ onMounted(() => {
 
       <div class="td__hero">
         <figure class="plate td__plate td__plate--photo">
-          <img src="/images/romulad.jpeg" alt="Portrait de Romuald Wadagni" />
+          <img
+            src="/images/romulad.jpeg"
+            alt="Portrait de Romuald Wadagni"
+            loading="lazy"
+            decoding="async"
+          />
           <span class="td__plate-tag num">19</span>
           <span class="td__plate-year num">2026</span>
           <span class="plate__veil" />

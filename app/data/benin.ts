@@ -343,7 +343,7 @@ export const leaders: Leader[] = [
     kind: 'Directoire militaire',
     tone: 'ink',
     note: 'Dirige le Directoire militaire pendant cinq mois, puis passe la main au Conseil présidentiel.',
-    photo: '/images/paul emile desouza.png'
+    photo: '/images/paul emile desouza.jpg'
   },
   {
     no: '12',
@@ -364,7 +364,7 @@ export const leaders: Leader[] = [
     kind: 'Président du Conseil',
     tone: 'red',
     note: 'Descendant direct des rois d’Abomey, chirurgien-dentiste, maire d’Abomey en 1956. Dernier renversé de la série.',
-    photo: '/images/ahomadegbe.png'
+    photo: '/images/ahomadegbe.jpg'
   },
   {
     no: '14',
@@ -375,7 +375,7 @@ export const leaders: Leader[] = [
     kind: 'Ère révolutionnaire',
     tone: 'green',
     note: 'Surnommé « le Caméléon ». Marxisme-léninisme en 1974, parti unique et République populaire en 1975, opération Crevette déjouée en 1977, puis la Conférence nationale.',
-    photo: '/images/kerokou plus jeune.png'
+    photo: '/images/kerokou plus jeune.jpg'
   },
   {
     no: '15',
@@ -386,7 +386,7 @@ export const leaders: Leader[] = [
     kind: 'Première alternance',
     tone: 'yellow',
     note: 'Économiste passé par le FMI et la Banque mondiale, Premier ministre de la transition puis président. Maire de Cotonou de 2003 à 2015.',
-    photo: '/images/nicephore jeune.png'
+    photo: '/images/nicephore jeune.jpg'
   },
   {
     no: '16',
@@ -397,7 +397,7 @@ export const leaders: Leader[] = [
     kind: 'Retour par les urnes',
     tone: 'green',
     note: 'Dix ans de « démocratie apaisée » : respect des institutions, dialogue social, liberté de la presse, et un départ volontaire.',
-    photo: '/images/kereokouvieux.png'
+    photo: '/images/kereokouvieux.jpg'
   },
   {
     no: '17',

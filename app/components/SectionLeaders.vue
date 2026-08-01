@@ -69,7 +69,13 @@ onMounted(() => {
       <ul class="ld__grid">
         <li v-for="l in leaders" :key="l.no + l.name" class="ld__card" :data-tone="l.tone">
           <figure class="plate ld__plate" :class="{ 'ld__plate--photo': l.photo }">
-            <img v-if="l.photo" :src="l.photo" :alt="`Portrait de ${l.name}`" loading="lazy" />
+            <img
+              v-if="l.photo"
+              :src="l.photo"
+              :alt="`Portrait de ${l.name}`"
+              loading="lazy"
+              decoding="async"
+            />
             <span v-else class="ld__initials">{{ l.initials }}</span>
             <span class="ld__plate-no num">{{ l.no }}</span>
             <span class="ld__span num">{{ l.span }}</span>
